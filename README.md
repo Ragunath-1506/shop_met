@@ -61,4 +61,3 @@ Implemented using **onClick() functions**:
 
 ---
 
-## 📂 Project Structure
